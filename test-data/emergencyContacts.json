@@ -1,0 +1,3 @@
+{
+  "relationships": ["Brother", "Sister", "Parent", "Spouse", "Friend"]
+}
